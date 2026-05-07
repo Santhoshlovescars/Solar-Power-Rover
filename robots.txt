@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suryastra32.github.io/Solar-Power-Rover/sitemap.xml
